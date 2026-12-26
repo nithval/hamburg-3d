@@ -1,0 +1,7 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Fly through Hamburg in 3D</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0D0D10;color:#fff;font:15px/1.4 Inter,system-ui,sans-serif;overflow:hidden}canvas{position:fixed;inset:0;touch-action:none}
+header{position:fixed;left:16px;top:14px;right:16px;pointer-events:none;text-shadow:0 1px 8px #000}h1{font:400 30px/1.1 "Instrument Serif",Georgia,serif;margin:0 0 4px}#msg{color:#FAD80A;min-height:21px}
+#bar{position:fixed;left:0;right:0;bottom:52px;display:flex;gap:8px;overflow-x:auto;padding:0 16px}button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #fff4;background:#0D0D10d0;color:#fff;font:600 15px Inter,system-ui,sans-serif}button:hover,button:focus-visible{border-color:#FAD80A}
+footer{position:fixed;left:0;right:0;bottom:0;padding:8px 16px 10px;background:#0D0D10c0;font-size:12px}a{color:#fff}</style>
+<header><h1>Fly through Hamburg</h1><div>Drag to move. Pinch or scroll to zoom. Two fingers or right-click to turn.</div><div id=msg role=status>Loading the city, about 20 seconds…</div></header>
+<div id=bar></div><footer>3D data: Freie und Hansestadt Hamburg, LGV (2022), <a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>, unchanged. Not an official city page. Use Wi-Fi: it loads a lot of data.</footer><script type=module src=app.js></script></html>
